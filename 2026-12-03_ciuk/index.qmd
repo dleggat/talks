@@ -266,13 +266,16 @@ Trusted Research on Untrusted Systems using TEEs (TRUSTEE)
 ## Vendor implementations of TEEs
 
 <div style="margin-top: 20px;"></div>
-| Vendor | TEE technology | Generation implemented |
-| ------ | -------------- | ---------------------- |
-| [Intel]{.fragment}  | [Trust Domain Extensions (TDX)]{.fragment} | [4th gen Xeon (Sapphire Rapids)]{.fragment} |
-| [AMD]{.fragment}    | [Secure Encrypted Virtualisation (SEV)]{.fragment} | [EPYC 7003 (Milan)]{.fragment} |
-|        | [TEE Device Interface Security Protocol (TDISP)]{.fragment} | [EPYC 9005 (Turin)]{.fragment} |
-| [ARM]{.fragment}    | [Realm Management Extension (RME)]{.fragment} | [Optional from ARM v9]{.fragment} |
-| [Nvidia]{.fragment} | [GPU CC mode]{.fragment} | [Hopper and Blackwell GPUs [^1]]{.fragment} |
+| Vendor               | TEE technology                                              | Generation implemented                                         |
+| ------               | --------------                                              | ----------------------                                         |
+| [Intel]{.fragment}   | [Trust Domain Extensions (TDX)]{.fragment}                  | [4th gen Xeon (Sapphire Rapids)]{.fragment}                    |
+| [AMD]{.fragment}     | [Secure Encrypted Virtualisation (SEV)]{.fragment}          | [EPYC 7003 (Milan)]{.fragment}                                 |
+| [ARM]{.fragment}     | [Realm Management Extension (RME)]{.fragment}               | [Optional from ARM v9]{.fragment}                              |
+| [Nvidia]{.fragment}  | [GPU CC mode]{.fragment}                                    | [Hopper and Blackwell GPUs [^1]]{.fragment}                    |
+| [PCI-SIG]{.fragment} | [TEE Device Interface Security Protocol (TDISP)]{.fragment} | [EPYC 9005 (Turin)/ARMv9-A/Xeon 6 (Granite Rapids)]{.fragment} |
+
+
+
 
 <div style="margin-top: 30px;"></div>
 :::{.fragment}
@@ -280,7 +283,7 @@ So this technology exists in current HPC infrastructure
 :::
 [^1]: **Note:** Grace chips *aren't* compatible, so whilst Hoppers can run TEEs, Grace Hoppers cannot!
 
-## Can we turn on TEEs on a current, working HPC?
+## Can we turn on TEEs on a current, working HPC?{style="font-size: 78%"}
 
 :::{.fragment}
 We worked with the COSMA HPC sysadmins to see if we could deploy a TEE on a live HPC system.
@@ -306,32 +309,32 @@ So it was a smooth process and we are now able to process sensitive data on HPCs
 ::::{.columns}
 :::{.column}
 :::{.fragment}
-Getting *one* TEE running is difficult
+**Getting *one* TEE running is difficult**
 :::
 
 :::{.fragment}
-**BIOS settings**
+*BIOS settings*
 :::
 
 - CC not enabled by default in hardware
 - Not too difficult to update
  
 :::{.fragment}
-**OS and kernel version**
+*OS and kernel version*
 :::
 
 :::{.fragment}
 | OS | Linux kernel | CC support? |
 | -- | ------------ | ----------- |
 | Rocky/RHEL 9 | 5.14 | No |
-| Rocky/RHEL 10 | 6.12 | Technical preview |
+| Rocky/RHEL 10 | 6.12 | Yes (technical preview) |
 :::
 :::
 
 :::{.column}
 
 :::{.fragment}
-Updating at scale is largely impossible
+**Updating at scale is largely impossible**
 :::
 
 - HPC prioritises stability and up-time.
@@ -339,12 +342,21 @@ Updating at scale is largely impossible
   - A lot of work to check necessary packages on the new OS,
   - Updating hundreds of nodes puts a significant dent in up-time.
   
+:::{.fragment}
+**More philosophical questions**
+:::
+
+- Virtualisation model of CC vs traditional HPC scheduler
+- Responsibility for confidential code
+
 :::
 ::::
 
-# Is there no hope for CC on HPC?
+# Is there no hope for CC on HPC?{style="font-size: 65%"}
 
-[sad face image]
+:::{width=200}
+![](images/sad_face.png){fig-align="center" width=220.0}
+:::
 
 ## TEEs on future systems
 
