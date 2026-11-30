@@ -53,7 +53,7 @@
     "href": "2026-12-03_ciuk/index.html#vendor-implementations-of-tees",
     "title": "Securing our Sensitive Data",
     "section": "Vendor implementations of TEEs",
-    "text": "Vendor implementations of TEEs\n\n\n\n\n\n\n\n\n\n\n\nVendor\nTEE technology\nGeneration implemented\n\n\n\n\nIntel\nTrust Domain Extensions (TDX)\n4th gen Xeon (Sapphire Rapids)\n\n\nAMD\nSecure Encrypted Virtualisation (SEV)\nEPYC 7003 (Milan)\n\n\n\nTEE Device Interface Security Protocol (TDISP)\nEPYC 9005 (Turin)\n\n\nARM\nRealm Management Extension (RME)\nOptional from ARM v9\n\n\nNvidia\nGPU CC mode\nHopper and Blackwell GPUs 1\n\n\n\n\n\n\n\nSo this technology exists in current HPC infrastructure\n\nNote: Grace chips aren’t compatible, so whilst Hoppers can run TEEs, Grace Hoppers cannot!"
+    "text": "Vendor implementations of TEEs\n\n\n\n\n\n\n\n\n\n\n\nVendor\nTEE technology\nGeneration implemented\n\n\n\n\nIntel\nTrust Domain Extensions (TDX)\n4th gen Xeon (Sapphire Rapids)\n\n\nAMD\nSecure Encrypted Virtualisation (SEV)\nEPYC 7003 (Milan)\n\n\nARM\nRealm Management Extension (RME)\nOptional from ARM v9\n\n\nNvidia\nGPU CC mode\nHopper and Blackwell GPUs 1\n\n\nPCI-SIG\nTEE Device Interface Security Protocol (TDISP)\nEPYC 9005 (Turin)/ARMv9-A/Xeon 6 (Granite Rapids)\n\n\n\n\n\n\n\nSo this technology exists in current HPC infrastructure\n\nNote: Grace chips aren’t compatible, so whilst Hoppers can run TEEs, Grace Hoppers cannot!"
   },
   {
     "objectID": "2026-12-03_ciuk/index.html#can-we-turn-on-tees-on-a-current-working-hpc",
@@ -67,7 +67,7 @@
     "href": "2026-12-03_ciuk/index.html#difficulties-in-hpc-implementation",
     "title": "Securing our Sensitive Data",
     "section": "Difficulties in HPC implementation",
-    "text": "Difficulties in HPC implementation\n\n\n\nGetting one TEE running is difficult\n\n\nBIOS settings\n\n\nCC not enabled by default in hardware\nNot too difficult to update\n\n\nOS and kernel version\n\n\n\n\n\nOS\nLinux kernel\nCC support?\n\n\n\n\nRocky/RHEL 9\n5.14\nNo\n\n\nRocky/RHEL 10\n6.12\nTechnical preview\n\n\n\n\n\n\nUpdating at scale is largely impossible\n\n\nHPC prioritises stability and up-time.\nUpdating OS threatens both:\n\nA lot of work to check necessary packages on the new OS,\nUpdating hundreds of nodes puts a significant dent in up-time."
+    "text": "Difficulties in HPC implementation\n\n\n\nGetting one TEE running is difficult\n\n\nBIOS settings\n\n\nCC not enabled by default in hardware\nNot too difficult to update\n\n\nOS and kernel version\n\n\n\n\n\nOS\nLinux kernel\nCC support?\n\n\n\n\nRocky/RHEL 9\n5.14\nNo\n\n\nRocky/RHEL 10\n6.12\nYes (technical preview)\n\n\n\n\n\n\nUpdating at scale is largely impossible\n\n\nHPC prioritises stability and up-time.\nUpdating OS threatens both:\n\nA lot of work to check necessary packages on the new OS,\nUpdating hundreds of nodes puts a significant dent in up-time.\n\n\n\nMore philosophical questions\n\n\nVirtualisation model of CC vs traditional HPC scheduler\nResponsibility for confidential code"
   },
   {
     "objectID": "2026-12-03_ciuk/index.html#tees-on-future-systems",

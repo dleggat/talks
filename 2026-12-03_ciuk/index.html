@@ -449,19 +449,19 @@ Martin O’Reilly
 <td><span class="fragment">EPYC 7003 (Milan)</span></td>
 </tr>
 <tr class="odd">
-<td></td>
-<td><span class="fragment">TEE Device Interface Security Protocol (TDISP)</span></td>
-<td><span class="fragment">EPYC 9005 (Turin)</span></td>
-</tr>
-<tr class="even">
 <td><span class="fragment">ARM</span></td>
 <td><span class="fragment">Realm Management Extension (RME)</span></td>
 <td><span class="fragment">Optional from ARM v9</span></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><span class="fragment">Nvidia</span></td>
 <td><span class="fragment">GPU CC mode</span></td>
 <td><span class="fragment">Hopper and Blackwell GPUs <sup>1</sup></span></td>
+</tr>
+<tr class="odd">
+<td><span class="fragment">PCI-SIG</span></td>
+<td><span class="fragment">TEE Device Interface Security Protocol (TDISP)</span></td>
+<td><span class="fragment">EPYC 9005 (Turin)/ARMv9-A/Xeon 6 (Granite Rapids)</span></td>
 </tr>
 </tbody>
 </table>
@@ -472,7 +472,7 @@ Martin O’Reilly
 <p>So this technology exists in current HPC infrastructure</p>
 </div>
 <aside><ol class="aside-footnotes"><li id="fn1"><p><strong>Note:</strong> Grace chips <em>aren’t</em> compatible, so whilst Hoppers can run TEEs, Grace Hoppers cannot!</p></li></ol></aside></section>
-<section id="can-we-turn-on-tees-on-a-current-working-hpc" class="slide level2">
+<section id="can-we-turn-on-tees-on-a-current-working-hpc" class="slide level2" style="font-size: 78%">
 <h2>Can we turn on TEEs on a current, working HPC?</h2>
 <div class="fragment">
 <p>We worked with the COSMA HPC sysadmins to see if we could deploy a TEE on a live HPC system.</p>
@@ -496,17 +496,17 @@ Martin O’Reilly
 <div class="columns">
 <div class="column">
 <div class="fragment">
-<p>Getting <em>one</em> TEE running is difficult</p>
+<p><strong>Getting <em>one</em> TEE running is difficult</strong></p>
 </div>
 <div class="fragment">
-<p><strong>BIOS settings</strong></p>
+<p><em>BIOS settings</em></p>
 </div>
 <ul>
 <li class="fragment">CC not enabled by default in hardware</li>
 <li class="fragment">Not too difficult to update</li>
 </ul>
 <div class="fragment">
-<p><strong>OS and kernel version</strong></p>
+<p><em>OS and kernel version</em></p>
 </div>
 <div class="fragment">
 <table class="caption-top">
@@ -526,14 +526,14 @@ Martin O’Reilly
 <tr class="even">
 <td>Rocky/RHEL 10</td>
 <td>6.12</td>
-<td>Technical preview</td>
+<td>Yes (technical preview)</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div><div class="column">
 <div class="fragment">
-<p>Updating at scale is largely impossible</p>
+<p><strong>Updating at scale is largely impossible</strong></p>
 </div>
 <ul>
 <li class="fragment">HPC prioritises stability and up-time.</li>
@@ -543,12 +543,25 @@ Martin O’Reilly
 <li class="fragment">Updating hundreds of nodes puts a significant dent in up-time.</li>
 </ul></li>
 </ul>
+<div class="fragment">
+<p><strong>More philosophical questions</strong></p>
+</div>
+<ul>
+<li class="fragment">Virtualisation model of CC vs traditional HPC scheduler</li>
+<li class="fragment">Responsibility for confidential code</li>
+</ul>
 </div></div>
 </section></section>
 <section>
-<section id="is-there-no-hope-for-cc-on-hpc" class="title-slide slide level1 center">
+<section id="is-there-no-hope-for-cc-on-hpc" class="title-slide slide level1 center" style="font-size: 65%">
 <h1>Is there no hope for CC on HPC?</h1>
-<p>[sad face image]</p>
+<div width="200">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="images/sad_face.png" class="quarto-figure quarto-figure-center" width="220"></p>
+</figure>
+</div>
+</div>
 </section>
 <section id="tees-on-future-systems" class="slide level2">
 <h2>TEEs on future systems</h2>
