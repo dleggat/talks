@@ -358,7 +358,7 @@ So it was a smooth process and we are now able to process sensitive data on HPCs
 ![](images/sad_face.png){fig-align="center" width=220.0}
 :::
 
-## Confidential compute on future systems
+## Considerations for future systems
 
 :::{.fragment style="font-size: 105%"}
 **How we would implement CC on future HPC infrastructure**
@@ -369,17 +369,18 @@ So it was a smooth process and we are now able to process sensitive data on HPCs
 - Firmware must be configured correctly
   - Ensure BIOS settings to enable CCs are set correctly
 - Choose an appropriate Operating System
-  - By then, Rocky may fully support CC, or investigate alternatives [check alts]
+  - By then, Rocky may fully support CC, or investigate alternatives
 
 :::{.fragment style="font-size: 105%"}
-***Should* we implement them?**
+***Should* we implement CC?**
 :::
 
 - That topic is outside the scope of this talk.
 
 # Summary
 
-- 
-- TEEs offer 
-
-[Thoughtful and relevant conclusions go here]
+- Sensitive data is becoming more and more important in computational analyses.
+- TREs can keep this data safe, but are limited in compute power.
+- TEEs offer a layer of technical security that could allow this data to be processed on HPC.
+- Not practical on existing HPC systems,
+- BUT, future infrastructure *can* support TEEs if we design them to.
