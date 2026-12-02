@@ -222,7 +222,7 @@ Martin O’Reilly
 </ul>
 </div>
 </div><div class="column" style="width:60%;">
-<div style="margin-top: -50px;">
+<div style="margin-top: -20px;">
 
 </div>
 <div class="r-stack">
@@ -238,9 +238,6 @@ Martin O’Reilly
 <p><em>Stock photos from Magnific</em></p>
 </div>
 </div></div>
-<div class="fragment">
-<p>Anything you would store in a data safe haven, TRE, etc.</p>
-</div>
 </section>
 <section id="using-secure-data" class="slide level2">
 <h2>Using secure data</h2>
@@ -474,20 +471,25 @@ Martin O’Reilly
 <aside><ol class="aside-footnotes"><li id="fn1"><p><strong>Note:</strong> Grace chips <em>aren’t</em> compatible, so whilst Hoppers can run TEEs, Grace Hoppers cannot!</p></li></ol></aside></section>
 <section id="can-we-turn-on-tees-on-a-current-working-hpc" class="slide level2" style="font-size: 78%">
 <h2>Can we turn on TEEs on a current, working HPC?</h2>
-<div class="fragment">
+<div class="fragment" style="font-size: 120%">
 <p>We worked with the COSMA HPC sysadmins to see if we could deploy a TEE on a live HPC system.</p>
 </div>
-<div class="fragment">
+<div class="fragment" style="font-size: 120%">
 <p><strong>2 goals</strong></p>
 </div>
+<div style="font-size: 120%">
 <ul>
 <li class="fragment">Create an SEV-SNP enabled CVM on an EPYC-based node,</li>
 <li class="fragment">Deploying a CC-enabled TEE that included an H100.</li>
 </ul>
-<div class="fragment">
+</div>
+<div class="fragment" style="font-size: 120%">
 <p>So it was a smooth process and we are now able to process sensitive data on HPCs, right?</p>
 </div>
-<div class="fragment">
+<div style="margin-top: 150px;">
+
+</div>
+<div class="fragment" style="font-size: 300%; text-align: center;">
 <p><em>No.</em></p>
 </div>
 </section>
@@ -495,7 +497,7 @@ Martin O’Reilly
 <h2>Difficulties in HPC implementation</h2>
 <div class="columns">
 <div class="column">
-<div class="fragment">
+<div class="fragment" style="font-size: 105%">
 <p><strong>Getting <em>one</em> TEE running is difficult</strong></p>
 </div>
 <div class="fragment">
@@ -532,7 +534,7 @@ Martin O’Reilly
 </table>
 </div>
 </div><div class="column">
-<div class="fragment">
+<div class="fragment" style="font-size: 105%">
 <p><strong>Updating at scale is largely impossible</strong></p>
 </div>
 <ul>
@@ -543,7 +545,7 @@ Martin O’Reilly
 <li class="fragment">Updating hundreds of nodes puts a significant dent in up-time.</li>
 </ul></li>
 </ul>
-<div class="fragment">
+<div class="fragment" style="font-size: 105%">
 <p><strong>More philosophical questions</strong></p>
 </div>
 <ul>
@@ -563,10 +565,10 @@ Martin O’Reilly
 </div>
 </div>
 </section>
-<section id="tees-on-future-systems" class="slide level2">
-<h2>TEEs on future systems</h2>
-<div class="fragment">
-<p><strong>How we would implement TEEs on future HPC infrastructure</strong></p>
+<section id="confidential-compute-on-future-systems" class="slide level2">
+<h2>Confidential compute on future systems</h2>
+<div class="fragment" style="font-size: 105%">
+<p><strong>How we would implement CC on future HPC infrastructure</strong></p>
 </div>
 <ul>
 <li class="fragment">Hardware must support TEEs
@@ -582,15 +584,19 @@ Martin O’Reilly
 <li class="fragment">By then, Rocky may fully support CC, or investigate alternatives [check alts]</li>
 </ul></li>
 </ul>
-<div class="fragment">
+<div class="fragment" style="font-size: 105%">
 <p><strong><em>Should</em> we implement them?</strong></p>
 </div>
 <ul>
 <li class="fragment">That topic is outside the scope of this talk.</li>
 </ul>
 </section></section>
-<section id="conclusions" class="title-slide slide level1 center">
-<h1>Conclusions</h1>
+<section id="summary" class="title-slide slide level1 center">
+<h1>Summary</h1>
+<ul>
+<li class="fragment"></li>
+<li class="fragment">TEEs offer</li>
+</ul>
 <p>[Thoughtful and relevant conclusions go here]</p>
 
 
@@ -599,6 +605,7 @@ Martin O’Reilly
 
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
+<p><img src="images/ucl_arc.png" class="slide-logo"></p>
 <div class="footer footer-default">
 <p>Securing our sensitive data</p>
 </div>
