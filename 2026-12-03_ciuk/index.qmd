@@ -15,6 +15,7 @@ subtitle: The demand for and challenges of Confidential Computing on High Perfor
 format:
   revealjs:
     footer: Securing our sensitive data
+    logo: images/ucl_arc.png
 ---
 
 ## About the presenter
@@ -70,7 +71,7 @@ Data that contains information that *must not* be unintentionally disclosed
 
 :::{.column width=60%}
 
-<div style="margin-top: -50px;"></div>
+<div style="margin-top: -20px;"></div>
 :::{.r-stack}
 ![](images/identifiable.avif){.fragment fragment-index=1}
 
@@ -90,9 +91,6 @@ Data that contains information that *must not* be unintentionally disclosed
 :::
 ::::
 
-:::{.fragment}
-Anything you would store in a data safe haven, TRE, etc.
-:::
 
 ## Using secure data
 
@@ -285,22 +283,24 @@ So this technology exists in current HPC infrastructure
 
 ## Can we turn on TEEs on a current, working HPC?{style="font-size: 78%"}
 
-:::{.fragment}
+:::{.fragment style="font-size: 120%"}
 We worked with the COSMA HPC sysadmins to see if we could deploy a TEE on a live HPC system.
 :::
-:::{.fragment}
+:::{.fragment style="font-size: 120%"}
 **2 goals**
 :::
 
+:::{style="font-size: 120%"}
 - Create an SEV-SNP enabled CVM on an EPYC-based node,
 - Deploying a CC-enabled TEE that included an H100.
+:::
 
-
-:::{.fragment}
+:::{.fragment style="font-size: 120%"}
 So it was a smooth process and we are now able to process sensitive data on HPCs, right?
 :::
 
-:::{.fragment}
+<div style="margin-top: 150px;"></div>
+:::{.fragment style="font-size: 300%; text-align: center;"}
 *No.*
 :::
 
@@ -308,7 +308,7 @@ So it was a smooth process and we are now able to process sensitive data on HPCs
 
 ::::{.columns}
 :::{.column}
-:::{.fragment}
+:::{.fragment style="font-size: 105%"}
 **Getting *one* TEE running is difficult**
 :::
 
@@ -333,7 +333,7 @@ So it was a smooth process and we are now able to process sensitive data on HPCs
 
 :::{.column}
 
-:::{.fragment}
+:::{.fragment style="font-size: 105%"}
 **Updating at scale is largely impossible**
 :::
 
@@ -342,7 +342,7 @@ So it was a smooth process and we are now able to process sensitive data on HPCs
   - A lot of work to check necessary packages on the new OS,
   - Updating hundreds of nodes puts a significant dent in up-time.
   
-:::{.fragment}
+:::{.fragment style="font-size: 105%"}
 **More philosophical questions**
 :::
 
@@ -358,10 +358,10 @@ So it was a smooth process and we are now able to process sensitive data on HPCs
 ![](images/sad_face.png){fig-align="center" width=220.0}
 :::
 
-## TEEs on future systems
+## Confidential compute on future systems
 
-:::{.fragment}
-**How we would implement TEEs on future HPC infrastructure**
+:::{.fragment style="font-size: 105%"}
+**How we would implement CC on future HPC infrastructure**
 :::
 
 - Hardware must support TEEs
@@ -371,12 +371,15 @@ So it was a smooth process and we are now able to process sensitive data on HPCs
 - Choose an appropriate Operating System
   - By then, Rocky may fully support CC, or investigate alternatives [check alts]
 
-:::{.fragment}
+:::{.fragment style="font-size: 105%"}
 ***Should* we implement them?**
 :::
 
 - That topic is outside the scope of this talk.
 
-# Conclusions
+# Summary
+
+- 
+- TEEs offer 
 
 [Thoughtful and relevant conclusions go here]
