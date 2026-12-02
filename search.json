@@ -70,11 +70,11 @@
     "text": "Difficulties in HPC implementation\n\n\n\nGetting one TEE running is difficult\n\n\nBIOS settings\n\n\nCC not enabled by default in hardware\nNot too difficult to update\n\n\nOS and kernel version\n\n\n\n\n\nOS\nLinux kernel\nCC support?\n\n\n\n\nRocky/RHEL 9\n5.14\nNo\n\n\nRocky/RHEL 10\n6.12\nYes (technical preview)\n\n\n\n\n\n\nUpdating at scale is largely impossible\n\n\nHPC prioritises stability and up-time.\nUpdating OS threatens both:\n\nA lot of work to check necessary packages on the new OS,\nUpdating hundreds of nodes puts a significant dent in up-time.\n\n\n\nMore philosophical questions\n\n\nVirtualisation model of CC vs traditional HPC scheduler\nResponsibility for confidential code"
   },
   {
-    "objectID": "2026-12-03_ciuk/index.html#confidential-compute-on-future-systems",
-    "href": "2026-12-03_ciuk/index.html#confidential-compute-on-future-systems",
+    "objectID": "2026-12-03_ciuk/index.html#considerations-for-future-systems",
+    "href": "2026-12-03_ciuk/index.html#considerations-for-future-systems",
     "title": "Securing our Sensitive Data",
-    "section": "Confidential compute on future systems",
-    "text": "Confidential compute on future systems\n\nHow we would implement CC on future HPC infrastructure\n\n\nHardware must support TEEs\n\nNot too difficult, most current-gen hardware now does in various forms\n\nFirmware must be configured correctly\n\nEnsure BIOS settings to enable CCs are set correctly\n\nChoose an appropriate Operating System\n\nBy then, Rocky may fully support CC, or investigate alternatives [check alts]\n\n\n\nShould we implement them?\n\n\nThat topic is outside the scope of this talk."
+    "section": "Considerations for future systems",
+    "text": "Considerations for future systems\n\nHow we would implement CC on future HPC infrastructure\n\n\nHardware must support TEEs\n\nNot too difficult, most current-gen hardware now does in various forms\n\nFirmware must be configured correctly\n\nEnsure BIOS settings to enable CCs are set correctly\n\nChoose an appropriate Operating System\n\nBy then, Rocky may fully support CC, or investigate alternatives\n\n\n\nShould we implement CC?\n\n\nThat topic is outside the scope of this talk."
   },
   {
     "objectID": "2026-10-04_ssi-fellowship/index.html#research-software-before-rse",
