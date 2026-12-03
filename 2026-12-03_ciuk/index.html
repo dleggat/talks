@@ -175,18 +175,28 @@ Martin O’Reilly
 <h2>About the presenter</h2>
 <div class="columns">
 <div class="column" style="width:40%;">
+<div class="r-stack">
 <p><img data-src="images/selfie.png"></p>
+<p><img data-src="images/hep.png" class="fragment" data-fragment-index="1"></p>
+</div>
 </div><div class="column" style="width:60%;">
+<p><strong>Duncan Leggat</strong></p>
+<div class="fragment" data-fragment-index="1">
+<p>Former experimental particle physicist</p>
+</div>
+<div class="fragment" data-fragment-index="2">
+<p>RSE in UCL Advanced Research Computing</p>
+<div style="margin-top: -20px;">
+
+</div>
 <ul>
-<li class="fragment">Duncan Leggat</li>
-<li class="fragment">Former experimental particle physicist</li>
-<li class="fragment">RSE in UCL Advanced Research Computing
-<ul>
-<li class="fragment">Specialising in HPC,</li>
-<li class="fragment">GPU training,</li>
-<li class="fragment">Confidential computing.</li>
-</ul></li>
+<li class="fragment">HPC, GPU training, Confidential computing.</li>
 </ul>
+</div>
+<div style="margin-top: -20px;">
+
+</div>
+<p><img data-src="images/arc_highlighted.png" class="fragment" data-fragment-index="2"></p>
 </div></div>
 </section>
 <section>
@@ -282,7 +292,7 @@ Martin O’Reilly
 </div><div class="column" style="width:60%;">
 <div class="r-stack">
 <p><img data-src="images/anonymous_data.png" class="fragment" data-fragment-index="1"></p>
-<p><img data-src="images/TRE.png" class="fragment" style="width:60.0%" data-fragment-index="4"></p>
+<p><img data-src="images/tre_example.png" class="fragment" style="width:72.0%" data-fragment-index="4"></p>
 </div>
 </div></div>
 <div class="fragment">
@@ -468,25 +478,26 @@ Martin O’Reilly
 <div class="fragment">
 <p>So this technology exists in current HPC infrastructure</p>
 </div>
+<div style="margin-top: -30px;">
+
+</div>
 <aside><ol class="aside-footnotes"><li id="fn1"><p><strong>Note:</strong> Grace chips <em>aren’t</em> compatible, so whilst Hoppers can run TEEs, Grace Hoppers cannot!</p></li></ol></aside></section>
 <section id="can-we-turn-on-tees-on-a-current-working-hpc" class="slide level2" style="font-size: 78%">
 <h2>Can we turn on TEEs on a current, working HPC?</h2>
-<div class="fragment" style="font-size: 120%">
+<div class="fragment">
 <p>We worked with the COSMA HPC sysadmins to see if we could deploy a TEE on a live HPC system.</p>
 </div>
-<div class="fragment" style="font-size: 120%">
+<div class="fragment">
 <p><strong>2 goals</strong></p>
 </div>
-<div style="font-size: 120%">
 <ul>
 <li class="fragment">Create an SEV-SNP enabled CVM on an EPYC-based node,</li>
 <li class="fragment">Deploying a CC-enabled TEE that included an H100.</li>
 </ul>
-</div>
-<div class="fragment" style="font-size: 120%">
+<div class="fragment">
 <p>So it was a smooth process and we are now able to process sensitive data on HPCs, right?</p>
 </div>
-<div style="margin-top: 150px;">
+<div style="margin-top: 40px;">
 
 </div>
 <div class="fragment" style="font-size: 300%; text-align: center;">
@@ -636,7 +647,7 @@ Martin O’Reilly
       Reveal.initialize({
 'controlsAuto': true,
 'previewLinksAuto': false,
-'pdfSeparateFragments': false,
+'pdfSeparateFragments': true,
 'autoAnimateEasing': "ease",
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,

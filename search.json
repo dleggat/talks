@@ -4,7 +4,7 @@
     "href": "2026-12-03_ciuk/index.html#about-the-presenter",
     "title": "Securing our Sensitive Data",
     "section": "About the presenter",
-    "text": "About the presenter\n\n\n\n\n\nDuncan Leggat\nFormer experimental particle physicist\nRSE in UCL Advanced Research Computing\n\nSpecialising in HPC,\nGPU training,\nConfidential computing."
+    "text": "About the presenter\n\n\n\n\n\n\n\nDuncan Leggat\n\nFormer experimental particle physicist\n\n\nRSE in UCL Advanced Research Computing\n\n\n\n\nHPC, GPU training, Confidential computing."
   },
   {
     "objectID": "2026-12-03_ciuk/index.html#what-is-sensitive-data",
@@ -53,14 +53,14 @@
     "href": "2026-12-03_ciuk/index.html#vendor-implementations-of-tees",
     "title": "Securing our Sensitive Data",
     "section": "Vendor implementations of TEEs",
-    "text": "Vendor implementations of TEEs\n\n\n\n\n\n\n\n\n\n\n\nVendor\nTEE technology\nGeneration implemented\n\n\n\n\nIntel\nTrust Domain Extensions (TDX)\n4th gen Xeon (Sapphire Rapids)\n\n\nAMD\nSecure Encrypted Virtualisation (SEV)\nEPYC 7003 (Milan)\n\n\nARM\nRealm Management Extension (RME)\nOptional from ARM v9\n\n\nNvidia\nGPU CC mode\nHopper and Blackwell GPUs 1\n\n\nPCI-SIG\nTEE Device Interface Security Protocol (TDISP)\nEPYC 9005 (Turin)/ARMv9-A/Xeon 6 (Granite Rapids)\n\n\n\n\n\n\n\nSo this technology exists in current HPC infrastructure\n\nNote: Grace chips aren’t compatible, so whilst Hoppers can run TEEs, Grace Hoppers cannot!"
+    "text": "Vendor implementations of TEEs\n\n\n\n\n\n\n\n\n\n\n\nVendor\nTEE technology\nGeneration implemented\n\n\n\n\nIntel\nTrust Domain Extensions (TDX)\n4th gen Xeon (Sapphire Rapids)\n\n\nAMD\nSecure Encrypted Virtualisation (SEV)\nEPYC 7003 (Milan)\n\n\nARM\nRealm Management Extension (RME)\nOptional from ARM v9\n\n\nNvidia\nGPU CC mode\nHopper and Blackwell GPUs 1\n\n\nPCI-SIG\nTEE Device Interface Security Protocol (TDISP)\nEPYC 9005 (Turin)/ARMv9-A/Xeon 6 (Granite Rapids)\n\n\n\n\n\n\n\nSo this technology exists in current HPC infrastructure\n\n\n\n\nNote: Grace chips aren’t compatible, so whilst Hoppers can run TEEs, Grace Hoppers cannot!"
   },
   {
     "objectID": "2026-12-03_ciuk/index.html#can-we-turn-on-tees-on-a-current-working-hpc",
     "href": "2026-12-03_ciuk/index.html#can-we-turn-on-tees-on-a-current-working-hpc",
     "title": "Securing our Sensitive Data",
     "section": "Can we turn on TEEs on a current, working HPC?",
-    "text": "Can we turn on TEEs on a current, working HPC?\n\nWe worked with the COSMA HPC sysadmins to see if we could deploy a TEE on a live HPC system.\n\n\n2 goals\n\n\n\nCreate an SEV-SNP enabled CVM on an EPYC-based node,\nDeploying a CC-enabled TEE that included an H100.\n\n\n\nSo it was a smooth process and we are now able to process sensitive data on HPCs, right?\n\n\n\n\n\nNo."
+    "text": "Can we turn on TEEs on a current, working HPC?\n\nWe worked with the COSMA HPC sysadmins to see if we could deploy a TEE on a live HPC system.\n\n\n2 goals\n\n\nCreate an SEV-SNP enabled CVM on an EPYC-based node,\nDeploying a CC-enabled TEE that included an H100.\n\n\nSo it was a smooth process and we are now able to process sensitive data on HPCs, right?\n\n\n\n\n\nNo."
   },
   {
     "objectID": "2026-12-03_ciuk/index.html#difficulties-in-hpc-implementation",
