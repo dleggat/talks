@@ -16,24 +16,39 @@ format:
   revealjs:
     footer: Securing our sensitive data
     logo: images/ucl_arc.png
+    pdf-separate-fragments: true
 ---
 
 ## About the presenter
 
 ::::{.columns}
 :::{.column width=40%}
+:::{.r-stack}
 ![](images/selfie.png)
+
+![](images/hep.png){.fragment fragment-index=1}
+:::
 :::
 
 :::{.column width=60%}
 
-- Duncan Leggat
-- Former experimental particle physicist
-- RSE in UCL Advanced Research Computing
-  - Specialising in HPC,
-  - GPU training,
-  - Confidential computing.
+**Duncan Leggat**
+
+:::{.fragment fragment-index=1}
+Former experimental particle physicist
 :::
+:::{.fragment fragment-index=2}
+RSE in UCL Advanced Research Computing
+
+<div style="margin-top: -20px;"></div>
+ - HPC, GPU training, Confidential computing.
+:::
+
+<div style="margin-top: -20px;"></div>
+![](images/arc_highlighted.png){.fragment fragment-index=2}
+:::
+
+
 
 ::::
 
@@ -130,7 +145,7 @@ Current solutions:
 
 ![](images/anonymous_data.png){.fragment fragment-index=1}
 
-![](images/TRE.png){.fragment fragment-index=4 width=60%}
+![](images/tre_example.png){.fragment fragment-index=4 width=72%}
 
 :::
 
@@ -279,27 +294,26 @@ Trusted Research on Untrusted Systems using TEEs (TRUSTEE)
 :::{.fragment}
 So this technology exists in current HPC infrastructure
 :::
+<div style="margin-top: -30px;"></div>
 [^1]: **Note:** Grace chips *aren't* compatible, so whilst Hoppers can run TEEs, Grace Hoppers cannot!
 
 ## Can we turn on TEEs on a current, working HPC?{style="font-size: 78%"}
 
-:::{.fragment style="font-size: 120%"}
+:::{.fragment}
 We worked with the COSMA HPC sysadmins to see if we could deploy a TEE on a live HPC system.
 :::
-:::{.fragment style="font-size: 120%"}
+:::{.fragment}
 **2 goals**
 :::
 
-:::{style="font-size: 120%"}
 - Create an SEV-SNP enabled CVM on an EPYC-based node,
 - Deploying a CC-enabled TEE that included an H100.
-:::
 
-:::{.fragment style="font-size: 120%"}
+:::{.fragment}
 So it was a smooth process and we are now able to process sensitive data on HPCs, right?
 :::
 
-<div style="margin-top: 150px;"></div>
+<div style="margin-top: 40px;"></div>
 :::{.fragment style="font-size: 300%; text-align: center;"}
 *No.*
 :::
